@@ -174,7 +174,7 @@ class OBBInferencePipeline:
             torch.cuda.synchronize(self.device)
         elapsed_ms = (time.perf_counter() - started) * 1000
 
-        detections = detections.float().cpu()
+        detections = detections.to(device="cpu", dtype=torch.float32, copy=True)
         if len(detections):
             detections[:, 0] = (detections[:, 0] - letterbox_info.pad_left) / letterbox_info.scale
             detections[:, 1] = (detections[:, 1] - letterbox_info.pad_top) / letterbox_info.scale

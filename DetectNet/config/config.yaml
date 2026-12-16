@@ -22,6 +22,7 @@ inference:
   image_extensions: [.jpg, .jpeg, .png, .bmp, .tif, .tiff, .webp]
 
 test:
+  recursive: true
   input: ../test
   result: ../test/result.json
 

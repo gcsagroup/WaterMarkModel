@@ -32,10 +32,9 @@ class WatermarkClassifier(nn.Module):
 
 
 def _torch_load(path: Path) -> Any:
-    try:
-        return torch.load(path, map_location="cpu", weights_only=False)
-    except TypeError:
-        return torch.load(path, map_location="cpu")
+    if path.stat().st_size < 1024 and path.read_bytes().startswith(b"version https://git-lfs.github.com/spec/"):
+        raise ValueError("权重仍是 Git LFS 指针，请在仓库中运行 git lfs pull")
+    return torch.load(path, map_location="cpu", weights_only=True)
 
 
 def load_classifier(

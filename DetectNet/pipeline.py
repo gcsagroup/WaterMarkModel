@@ -275,7 +275,11 @@ class DetectionPipeline:
         output_path = resolve_config_path(
             required(test_config, "result", "test"), self.config_path
         )
-        return self.run(input_path, output_path)
+        # 测试集按类别分目录，普通推理仍使用原有的递归选项。
+        paths = discover_images(input_path, bool(test_config.get("recursive", self.recursive)), self.extensions)
+        results = self._infer_paths(paths)
+        self.save_results(results, output_path, input_path)
+        return results
 
 
 def parse_args() -> argparse.Namespace:

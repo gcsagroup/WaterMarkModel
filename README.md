@@ -4,6 +4,14 @@
 
 [Wispio 模型分发权限](WISPIO-MODEL-RIGHTS.md)列出 GCSA 已确认的授权范围，以及完整模型发行前仍需补齐的依据。
 
+首次运行前请安装 Git LFS，在仓库根目录执行以下命令，确保拉取了实际模型文件。DetectNet 和 OBBNet 的上游许可须分别核对。
+
+```sh
+git lfs install --local
+git lfs pull
+git lfs fsck
+```
+
 # 可见水印检测
 
 本目录包含两个相互衔接的可见水印模型：

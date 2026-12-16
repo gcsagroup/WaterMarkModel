@@ -65,3 +65,9 @@ Wispio 使用 YOLO11 OBB 做可见水印定位。GCSA 的确认涉及 `OBBNet/mo
 | VideoSeal v0 | Meta 明确模型适用 MIT。Wispio 固定 v0 的转换输入和独立的移动端产物摘要。[代码许可](https://github.com/facebookresearch/videoseal/blob/870ca7fb33578b90f14c602016b6c2788096226e/LICENSE) · [模型说明](https://github.com/facebookresearch/videoseal/blob/870ca7fb33578b90f14c602016b6c2788096226e/README.md) |
 
 VAE Invisible 的分发权限由[专门的 VAE 模型仓库](https://github.com/gcsagroup/Image-Steganography-Invisible-Watermark-Pipeline)维护。Wispio 另有可选的 VideoSeal 1.0 TorchScript 和 Watermark Anything 候选，两者未列入上表的内置移动端清单。Watermark Anything 的 `wam_mit.pth` 使用 MIT，原论文权重有不同的非商业条款，复用时须区分具体 checkpoint。[VideoSeal 1.0 来源](https://github.com/facebookresearch/videoseal/blob/870ca7fb33578b90f14c602016b6c2788096226e/README.md) · [Watermark Anything 权重说明](https://github.com/facebookresearch/watermark-anything/blob/2c08af04d037d5667c02f6ddebbda9ff04581c3e/README.md)
+
+## Hugging Face 分发核查
+
+DetectNet 的 `network.features` 中有 62 个四维卷积权重张量。将其按对应键与 [Torchvision MobileNet V3 Large](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_large.html) 的特征层对齐、展平并拼接，共 2,942,472 个参数。与 V1（8738ca79）和 V2（5c1a4163）的余弦相似度分别约为 0.0085 和 0.9982。这条线索可用于查找训练记录，无法单独证明来源或分发权。
+
+在确认初始化权重、训练数据和分发依据前，暂缓将 DetectNet 权重同步到 Hugging Face。OBBNet 的检查点标有 AGPL-3.0，须单独处理上游许可及对应源码义务，不能用 GCSA 的商用授权要求覆盖第三方已授予的权利。

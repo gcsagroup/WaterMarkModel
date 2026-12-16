@@ -4,6 +4,14 @@
 
 The [Wispio model rights record](WISPIO-MODEL-RIGHTS.md) lists the GCSA permissions confirmed for Wispio and the evidence still needed to distribute the complete models.
 
+Install Git LFS and run the following commands at the repository root to fetch the actual weights. Review the upstream terms for DetectNet and OBBNet separately.
+
+```sh
+git lfs install --local
+git lfs pull
+git lfs fsck
+```
+
 # Visible Watermark Detection
 
 This repository contains two connected visible-watermark models:
