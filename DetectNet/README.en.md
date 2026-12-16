@@ -1,6 +1,6 @@
 [简体中文](README.zh-Simplified.md) | [繁體中文](README.zh-Traditional.md) | [English](README.en.md)
 
-> **Commercial use requires prior authorization from GCSA.** See the [commercial use notice](../LICENSE.md) for scope and contact details. Third-party licenses still apply.
+> **Free for noncommercial use, including personal study and research. Commercial use requires prior authorization from GCSA.** See the [license](../LICENSE.md) for scope and contact details. Third-party licenses still apply.
 
 # Visible Watermark Screening Model
 

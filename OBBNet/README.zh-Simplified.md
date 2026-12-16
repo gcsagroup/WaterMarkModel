@@ -1,6 +1,6 @@
 [简体中文](README.zh-Simplified.md) | [繁體中文](README.zh-Traditional.md) | [English](README.en.md)
 
-> **商用前必须取得 GCSA 授权。** 适用范围及申请方式见[商用授权声明](../LICENSE.md)。第三方许可另行适用。
+> **个人学习、科研等非商业用途可免费使用。商用前必须取得 GCSA 授权。** 适用范围及申请方式见[使用许可](../LICENSE.md)。第三方许可另行适用。
 
 # 可见水印 OBB 检测模型
 
