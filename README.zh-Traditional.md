@@ -1,5 +1,7 @@
 [簡體中文](README.md) | [繁體中文](README.zh-Traditional.md) | [English](README.en.md)
 
+> **商用前必須取得 GCSA 授權。** 適用範圍及申請方式見[商用授權聲明](LICENSE.md)。第三方授權條款另行適用。
+
 [Wispio 模型散布權限](WISPIO-MODEL-RIGHTS.md)列出 GCSA 已確認的授權範圍，以及完整模型發行前仍須補齊的依據。
 
 # 可見水印檢測

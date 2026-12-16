@@ -1,5 +1,7 @@
 [简体中文](README.zh-Simplified.md) | [繁體中文](README.zh-Traditional.md) | [English](README.en.md)
 
+> **Commercial use requires prior authorization from GCSA.** See the [commercial use notice](../LICENSE.md) for scope and contact details. Third-party licenses still apply.
+
 # Visible Watermark OBB Detector
 
 The [OBBNet rights record](../WISPIO-MODEL-RIGHTS.md#obbnet) lists the GCSA permissions confirmed for Wispio and the evidence still needed to distribute the complete models.

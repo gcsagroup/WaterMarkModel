@@ -1,5 +1,7 @@
 [簡體中文](README.zh-Simplified.md) | [繁體中文](README.zh-Traditional.md) | [English](README.en.md)
 
+> **商用前必須取得 GCSA 授權。** 適用範圍及申請方式見[商用授權聲明](../LICENSE.md)。第三方授權條款另行適用。
+
 # 可見水印初篩模型推理項目
 
 ## 1. 項目用途與邊界

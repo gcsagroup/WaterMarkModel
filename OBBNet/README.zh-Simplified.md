@@ -1,5 +1,7 @@
 [简体中文](README.zh-Simplified.md) | [繁體中文](README.zh-Traditional.md) | [English](README.en.md)
 
+> **商用前必须取得 GCSA 授权。** 适用范围及申请方式见[商用授权声明](../LICENSE.md)。第三方许可另行适用。
+
 # 可见水印 OBB 检测模型
 
 [OBBNet 模型分发权限](../WISPIO-MODEL-RIGHTS.md#obbnet)列出 GCSA 已确认的授权范围，以及完整模型发行前仍需补齐的依据。
